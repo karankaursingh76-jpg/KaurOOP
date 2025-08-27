@@ -1,0 +1,8 @@
+C:\Users\ACT-STUDENT\Desktop\SINGH_EncapsulationUserInput\SINGH_EncapsulationUserInput\bin\Debug\SINGH_EncapsulationUserInput.exe.config
+C:\Users\ACT-STUDENT\Desktop\SINGH_EncapsulationUserInput\SINGH_EncapsulationUserInput\bin\Debug\SINGH_EncapsulationUserInput.exe
+C:\Users\ACT-STUDENT\Desktop\SINGH_EncapsulationUserInput\SINGH_EncapsulationUserInput\bin\Debug\SINGH_EncapsulationUserInput.pdb
+C:\Users\ACT-STUDENT\Desktop\SINGH_EncapsulationUserInput\SINGH_EncapsulationUserInput\obj\Debug\SINGH_EncapsulationUserInput.csproj.AssemblyReference.cache
+C:\Users\ACT-STUDENT\Desktop\SINGH_EncapsulationUserInput\SINGH_EncapsulationUserInput\obj\Debug\SINGH_EncapsulationUserInput.csproj.CoreCompileInputs.cache
+C:\Users\ACT-STUDENT\Desktop\SINGH_EncapsulationUserInput\SINGH_EncapsulationUserInput\obj\Debug\SINGH_EncapsulationUserInput.exe
+C:\Users\ACT-STUDENT\Desktop\SINGH_EncapsulationUserInput\SINGH_EncapsulationUserInput\obj\Debug\SINGH_EncapsulationUserInput.pdb
+C:\Users\ACT-STUDENT\Desktop\SINGH_EncapsulationUserInput\SINGH_EncapsulationUserInput\obj\Debug\SINGH_EncapsulationUserInput.exe.config
