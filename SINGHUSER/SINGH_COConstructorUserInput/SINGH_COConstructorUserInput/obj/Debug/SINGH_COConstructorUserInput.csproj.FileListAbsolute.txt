@@ -1,0 +1,8 @@
+C:\Users\ACT-STUDENT\Desktop\SINGH_COConstructorUserInput\SINGH_COConstructorUserInput\bin\Debug\SINGH_COConstructorUserInput.exe.config
+C:\Users\ACT-STUDENT\Desktop\SINGH_COConstructorUserInput\SINGH_COConstructorUserInput\bin\Debug\SINGH_COConstructorUserInput.exe
+C:\Users\ACT-STUDENT\Desktop\SINGH_COConstructorUserInput\SINGH_COConstructorUserInput\bin\Debug\SINGH_COConstructorUserInput.pdb
+C:\Users\ACT-STUDENT\Desktop\SINGH_COConstructorUserInput\SINGH_COConstructorUserInput\obj\Debug\SINGH_COConstructorUserInput.csproj.AssemblyReference.cache
+C:\Users\ACT-STUDENT\Desktop\SINGH_COConstructorUserInput\SINGH_COConstructorUserInput\obj\Debug\SINGH_COConstructorUserInput.csproj.CoreCompileInputs.cache
+C:\Users\ACT-STUDENT\Desktop\SINGH_COConstructorUserInput\SINGH_COConstructorUserInput\obj\Debug\SINGH_COConstructorUserInput.exe
+C:\Users\ACT-STUDENT\Desktop\SINGH_COConstructorUserInput\SINGH_COConstructorUserInput\obj\Debug\SINGH_COConstructorUserInput.pdb
+C:\Users\ACT-STUDENT\Desktop\SINGH_COConstructorUserInput\SINGH_COConstructorUserInput\obj\Debug\SINGH_COConstructorUserInput.exe.config
